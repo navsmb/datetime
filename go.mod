@@ -1,4 +1,4 @@
-module github.com/nav-inc/datetime
+module github.com/navsmb/datetime
 
 go 1.16
 

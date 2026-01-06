@@ -1,4 +1,4 @@
-# datetime [![Build Status](https://travis-ci.com/nav-inc/datetime.svg?branch=master)](https://travis-ci.com/nav-inc/datetime) 
+# datetime [![Build Status](https://travis-ci.com/navsmb/datetime.svg?branch=master)](https://travis-ci.com/navsmb/datetime) 
 
 `datetime` provides a Parse function for turning commonly-used 
 [ISO 8601](http://www.loc.gov/standards/datetime/iso-tc154-wg5_n0038_iso_wd_8601-1_2016-02-16.pdf) date/time formats into
@@ -17,7 +17,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/nav-inc/datetime"
+	"github.com/navsmb/datetime"
 )
 
 func main() {
