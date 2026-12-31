@@ -20,8 +20,12 @@ type DefaultUTC time.Time
 
 // String returns the DefaultUTC's RFC3339Nano representation.
 func (d DefaultUTC) String() string {
-	t := time.Time(d)
-	return t.Format(time.RFC3339Nano)
+	return d.Format(time.RFC3339Nano)
+}
+
+// Format returns the timestamp formatted according to the supplied [time.Time.Format] layout.
+func (d DefaultUTC) Format(layout string) string {
+	return time.Time(d).Format(layout)
 }
 
 // UnmarshalJSON implements the JSON Unmarshaler interface, allowing datetime.DefaultUTC struct fields
@@ -53,8 +57,12 @@ type DefaultLocal time.Time
 
 // String returns the DefaultLocal's RFC3339Nano representation.
 func (d DefaultLocal) String() string {
-	t := time.Time(d)
-	return t.Format(time.RFC3339Nano)
+	return d.Format(time.RFC3339Nano)
+}
+
+// Format returns the timestamp formatted according to the supplied [time.Time.Format] layout.
+func (d DefaultLocal) Format(layout string) string {
+	return time.Time(d).Format(layout)
 }
 
 // UnmarshalJSON implements the JSON Unmarshaler interface, allowing datetime.DefaultLocal struct fields
