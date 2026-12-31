@@ -39,6 +39,14 @@ func TestParse(t *testing.T) {
 	}
 }
 
+func TestFormat(t *testing.T) {
+	offset := time.FixedZone("IST", 5*60*60+30*60)
+	value := time.Date(2020, time.February, 29, 15, 4, 5, 123456789, offset)
+	const layout = "02 Jan 2006 15:04:05.000 -07:00"
+	assert.Equal(t, "29 Feb 2020 15:04:05.123 +05:30", DefaultLocal(value).Format(layout))
+	assert.Equal(t, "29 Feb 2020 09:34:05.123 +00:00", DefaultUTC(value.UTC()).Format(layout))
+}
+
 func TestString(t *testing.T) {
 	tt := []struct {
 		dt     DefaultUTC
